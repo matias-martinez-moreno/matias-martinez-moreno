@@ -1,4 +1,4 @@
-<picture><img src="assets/header.svg" width="100%" alt="Matías Martínez Moreno · Systems Engineering · Software, automation and AI"/></picture>
+<picture><img src="assets/header.jpg" width="100%" alt="Matías Martínez Moreno · Web apps, automation and computer vision"/></picture>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/matias-martinez-moreno"><img src="https://img.shields.io/badge/LinkedIn-matias--martinez--moreno-2563EB?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1E40AF" alt="LinkedIn"/></a>
