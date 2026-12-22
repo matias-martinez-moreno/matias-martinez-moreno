@@ -25,8 +25,11 @@
   <picture><img src="assets/project-latinco.svg" width="99%" alt="Latinco · tender intelligence web app, a WhatsApp AI chatbot connected to GLPI via webhooks and REST APIs, and Power Automate flows using Power Query with email alerts (private)"/></picture>
 </p>
 <p align="center">
+  <picture><img src="assets/project-incarosa-v3.svg" width="99%" alt="Incarosa · obligations and evidence management web app, and a company-wide management handover diagnostic (private)"/></picture>
+</p>
+<p align="center">
   <a href="https://github.com/matias-martinez-moreno/Controller"><img src="assets/project-controller.svg" width="49%" alt="Controller · AWS horizontal autoscaling controller"/></a>
-  <picture><img src="assets/project-incarosa-v2.svg" width="49%" alt="Incarosa · obligations and evidence management web app, and a company-wide management handover diagnostic (private)"/></picture>
+  <picture><img src="assets/project-kuni.svg" width="49%" alt="Kuni · Catholic prayer website"/></picture>
 </p>
 <p align="center">
   <a href="https://github.com/Porvoz/Porvoz_web"><img src="assets/project-porvoz.svg" width="99%" alt="Porvoz · AI medication reminders with voice calls"/></a>
@@ -37,7 +40,7 @@
 <h3 align="center">Stack</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,django,flask,postgres,redis,js,docker,aws,terraform,git&perline=11&theme=light" alt="Python, PyTorch, Django, Flask, PostgreSQL, Redis, JavaScript, Docker, AWS, Terraform, Git"/>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,django,flask,postgres,redis,docker,aws,terraform,git&perline=11&theme=light" alt="Python, PyTorch, Django, Flask, PostgreSQL, Redis, Docker, AWS, Terraform, Git"/>
 </p>
 
 <br/>
