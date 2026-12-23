@@ -9,24 +9,13 @@
     @keyframes nudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(5px); } }
   </style>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d7e9de"/><stop offset="1" stop-color="#f3f9f5"/></linearGradient>
-    <linearGradient id="bd" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="600" y2="240" spreadMethod="reflect">
-      <stop offset="0" stop-color="#15803d"/><stop offset=".5" stop-color="#22c55e" stop-opacity=".15"/><stop offset="1" stop-color="#22c55e" stop-opacity=".7"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;600 240;0 0" dur="9s" repeatCount="indefinite"/>
-    </linearGradient>
-    <radialGradient id="halo"><stop offset="0" stop-color="#15803d" stop-opacity=".14"/><stop offset="1" stop-color="#15803d" stop-opacity="0"/></radialGradient>
-    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="45"/></filter>
     <clipPath id="clip"><rect width="600" height="240" rx="22"/></clipPath>
   </defs>
   <g clip-path="url(#clip)" class="sans">
-    <rect width="600" height="240" fill="url(#bg)"/>
-    <circle cx="80" cy="240" r="120" fill="#22c55e" opacity=".08" filter="url(#blur)">
-      <animate attributeName="opacity" values=".05;.12;.05" dur="7s" repeatCount="indefinite"/>
-    </circle>
+    <rect width="600" height="240" fill="#ffffff"/>
     <g transform="translate(90 120)"><g class="in a1">
-      <circle r="62" fill="url(#halo)"/>
-      <circle r="44" fill="#ffffff" stroke="#15803d" stroke-opacity=".3" stroke-width="1.5"/>
-      <circle r="52" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="10 9" stroke-opacity=".6">
+      <circle r="46" fill="#15803d" fill-opacity=".08"/>
+      <circle r="52" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="10 9" stroke-opacity=".35">
         <animateTransform attributeName="transform" type="rotate" values="0;360" dur="20s" repeatCount="indefinite"/>
       </circle>
       <circle r="26" fill="none" stroke="#15803d" stroke-width="2.5" opacity=".5"/>
@@ -41,11 +30,9 @@
       <text x="170" y="108" font-size="32" font-weight="800" fill="#0f172a">Calories from a photo</text>
     </g>
     <text class="in a3" x="170" y="144" font-size="18" fill="#334155"><tspan x="170" dy="0">Estimates calories and macros from a</tspan><tspan x="170" dy="26">food photo with 90% intervals; 13.8%</tspan><tspan x="170" dy="26">error on the Nutrition5k test set.</tspan></text>
-    <g class="in a3"><g transform="translate(170 220)"><rect width="69" height="28" rx="14" fill="#15803d" fill-opacity=".08" stroke="#15803d" stroke-opacity=".25"/><text x="34.5" y="19" text-anchor="middle" font-size="13" font-weight="600" fill="#15803d">DINOv2</text></g><g transform="translate(247 220)"><rect width="84" height="28" rx="14" fill="#15803d" fill-opacity=".08" stroke="#15803d" stroke-opacity=".25"/><text x="42.0" y="19" text-anchor="middle" font-size="13" font-weight="600" fill="#15803d">ConvNeXt</text></g><g transform="translate(339 220)"><rect width="92" height="28" rx="14" fill="#15803d" fill-opacity=".08" stroke="#15803d" stroke-opacity=".25"/><text x="46.0" y="19" text-anchor="middle" font-size="13" font-weight="600" fill="#15803d">Conformal</text></g></g>
+    <g class="in a3"><g transform="translate(170 220)"><rect width="69" height="28" rx="14" fill="#f1f5f9" stroke="#e2e8f0"/><text x="34.5" y="19" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">DINOv2</text></g><g transform="translate(247 220)"><rect width="84" height="28" rx="14" fill="#f1f5f9" stroke="#e2e8f0"/><text x="42.0" y="19" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">ConvNeXt</text></g><g transform="translate(339 220)"><rect width="92" height="28" rx="14" fill="#f1f5f9" stroke="#e2e8f0"/><text x="46.0" y="19" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">Conformal</text></g></g>
     
     </g>
   </g>
-  <rect x=".75" y=".75" width="598.5" height="238.5" rx="21.25" fill="none" stroke="#15803d" stroke-opacity=".45" stroke-width="1.5"/>
-  <g clip-path="url(#clip)"><rect width="600" height="3" fill="#15803d" opacity=".35"/>
-    <rect width="180" height="3" fill="#15803d"><animate attributeName="x" values="-180;600" dur="4s" repeatCount="indefinite"/></rect></g>
+  <rect x=".75" y=".75" width="598.5" height="238.5" rx="21.25" fill="none" stroke="#d5dbe5" stroke-width="1.5"/>
 </svg>
